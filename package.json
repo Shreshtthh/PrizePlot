@@ -1,0 +1,21 @@
+{
+  "name": "prizeplot-ai",
+  "version": "1.0.0",
+  "description": "Autonomous AI agent for esports prize distribution on Somnia",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install-all": "npm install && cd contracts && npm install && cd ../backend && npm install && cd ../frontend && npm install",
+    "deploy": "cd contracts && npm run deploy",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

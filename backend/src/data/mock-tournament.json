@@ -1,0 +1,35 @@
+{
+  "tournament": {
+    "id": 99999,
+    "name": "Demo Tournament (Backup)",
+    "state": "pending",
+    "tournament_type": "single elimination",
+    "url": "demo-backup"
+  },
+  "participants": [
+    {
+      "id": 1,
+      "name": "PlayerAlpha",
+      "final_rank": 1,
+      "display_name": "PlayerAlpha"
+    },
+    {
+      "id": 2,
+      "name": "PlayerBeta",
+      "final_rank": 2,
+      "display_name": "PlayerBeta"
+    },
+    {
+      "id": 3,
+      "name": "PlayerGamma",
+      "final_rank": 3,
+      "display_name": "PlayerGamma"
+    },
+    {
+      "id": 4,
+      "name": "PlayerDelta",
+      "final_rank": 4,
+      "display_name": "PlayerDelta"
+    }
+  ]
+}

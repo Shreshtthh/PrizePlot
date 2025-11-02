@@ -1,0 +1,19 @@
+{
+  "name": "prizeplot-contracts",
+  "version": "1.0.0",
+  "description": "PrizePilot smart contracts",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts --network somniaTestnet",
+    "verify": "hardhat verify --network somniaTestnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "^3.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  }
+}
